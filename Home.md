@@ -1,4 +1,5 @@
 import random
+
 project_type = ['A','AA','AAA']
 
 a_income_table = {'bomb' : 0, '1star' : 5,'2star' : 10, "3star" : 15}
